@@ -44,26 +44,26 @@
     "seats": "30 Seats",
     "description": "Bachelor of Education in Special Education with specialization in Specific Learning Disabilities (SLD), equipping educators with specialized diagnostic assessment, remedial education, and inclusive teaching strategies for children with dyslexia, dysgraphia, and dyscalculia.",
     "highlights": [
-      "Rehabilitation Council of India (RCI) Recognized",
+      "Rehabilitation Council of India (RCI) Recognized (2024 Framework)",
+      "Affiliated to Maharshi Dayanand University (MDU), Rohtak (NAAC 'A+' Grade)",
       "Specialized in Specific Learning Disabilities (SLD / Dyslexia)",
       "Clinical Diagnosis, Screening & Remedial Learning Modules",
-      "Inclusive School Training & Rehabilitation Centers Attachment",
+      "Intensive 10-Week Inclusive School Internship & Teaching Practicum",
       "Direct Eligibility for RCI Professional CRR Registration"
     ],
     "careerOpportunities": [
-      "Special Educator in Inclusive & Mainstream Schools",
-      "Remedial Educator in Child Guidance Clinics",
-      "Specialized Tutor for Children with Dyslexia & Learning Challenges",
-      "Resource Teacher under Samagra Shiksha Abhiyan",
-      "Registered Rehabilitation Practitioner under RCI (CRR Number)"
+      "Special Educator in Inclusive, CBSE & ICSE Mainstream Schools",
+      "Remedial Educator in Child Guidance Clinics & Hospitals",
+      "Resource Teacher / Cluster Educator under Samagra Shiksha Abhiyan",
+      "Registered Rehabilitation Practitioner under RCI (CRR Number)",
+      "Private Remedial Consultant & Learning Disability Assessment Specialist"
     ],
     "curriculumHighlights": [
-      "Introduction to Disabilities & Inclusive Education",
-      "Identification & Psycho-Educational Assessment of SLD",
-      "Curriculum Designing, Adaptation & Accommodations for SLD",
-      "Remedial Teaching Methodologies for Reading, Writing & Math",
-      "Behavior Modification & Assistive Educational Technology",
-      "Clinical Practicum & Inclusive School Placement"
+      "Semester I: Human Growth, Contemporary India, Introduction to Disabilities & SLD Assessment",
+      "Semester II: Learning & Teaching, School Pedagogy (Maths/Science/SSt & Hindi/English) & TLM",
+      "Semester III: Intervention Strategies for SLD, Assistive Technology & 10-Week School Internship",
+      "Semester IV: Life Skills, EPC (Reading Texts, Arts, Research/Stats) & Dual Special School Internships",
+      "Total 80 Credits & 2,000 Marks across 4 Regular Semesters as per RCI 2024 Framework"
     ],
     "admissionProcess": "Admissions are conducted through university counseling based on graduation merit following Rehabilitation Council of India (RCI) and MDU Rohtak norms."
   },
@@ -73,33 +73,37 @@
     "shortCode": "M.Ed Spl Ed (SLD)",
     "category": "Postgraduate Education",
     "duration": "2 Years (Regular)",
-    "eligibility": "B.Ed. Special Education (SLD) or B.Ed. with Diploma in Special Education (min 50% marks)",
+    "eligibility": "B.Ed. Special Education (SLD / any disability area) with min 50% marks, OR B.Ed. (General) with Diploma in Special Education (min 50% marks), OR 4-Year Integrated B.A./B.Sc. B.Ed. Spl. Ed.",
     "affiliation": "Affiliated to MDU, Rohtak & Recognized by RCI",
-    "seats": "10 Seats",
-    "description": "Master of Education in Special Education focusing on Specific Learning Disabilities (SLD), training advanced special educators, researchers, teacher-educators, policy implementers, and institutional supervisors in the field of inclusive education.",
+    "seats": "10 Seats (1:10 Faculty-Learner Ratio)",
+    "description": "Master of Education in Special Education (SLD) is a premier 2-year post-graduate teacher-education program under the RCI 2024 Framework. It equips special educators with advanced diagnostic capabilities, empirical research competencies, clinical supervision, and instructional leadership for appointment as Teacher Educators in B.Ed./D.Ed. colleges.",
     "highlights": [
-      "Advanced Post-Graduate Program Recognized by RCI",
-      "Advanced Diagnostic Assessment & Psycho-Educational Research",
-      "Prepares Teacher Educators, Curriculum Developers & Supervisors",
-      "Master's Dissertation, Advanced Practicum & Clinical Internship",
-      "Direct Pathway to Doctoral (Ph.D.) Research in Education"
+      "RCI Approved 2-Year Master's Degree (2024 Framework, Effective 2024-25)",
+      "Affiliated to Maharshi Dayanand University (MDU), Rohtak (NAAC 'A+' Grade)",
+      "Prepares Master Teacher Educators for B.Ed. & D.Ed. Training Colleges",
+      "Master's Research Dissertation (14 Credits) with Empirical Field Investigation",
+      "Supervised College Internship (4 Weeks) & Community Field Placement (4 Weeks)",
+      "Direct RCI CRR Registration as Special Educator (Professional) / Teacher Educator"
     ],
     "careerOpportunities": [
-      "Assistant Professor / Teacher Educator in Colleges of Education",
-      "Senior Special Education Consultant & Institutional Supervisor",
-      "Curriculum & Policy Specialist in State / National Educational Boards",
-      "Head of Inclusive Education Departments in Premier Institutions",
-      "Educational Researcher & Clinical Assessment Director"
+      "Assistant Professor / Teacher Educator in B.Ed. & D.Ed. Colleges of Special Education",
+      "Head of Department / Academic Director in Inclusive & Special Schools",
+      "Curriculum & Policy Advisor in State / National Educational Boards",
+      "Director of Clinical Assessment & Diagnostic Research Centers",
+      "Registered Rehabilitation Practitioner under RCI (CRR Registration)",
+      "Direct Pathway to Doctoral (Ph.D.) Research in Special Education"
     ],
     "curriculumHighlights": [
-      "Advanced Educational Psychology & Neurobiology of Learning",
-      "Research Methodology & Applied Statistics in Special Education",
-      "Advanced Diagnostic Testing & Clinical Interventions in SLD",
-      "Teacher Education & Curriculum Supervision",
-      "Master's Research Dissertation & Defense",
-      "Internship in Teacher Training Colleges & Special Centers"
+      "Area A: Core Courses — Educational Developments, Psychology, Research Stats, Curriculum & Perspectives (18 Credits)",
+      "Area B: SLD Specialization — Diagnostic Assessment, Remedial Strategies, Adulthood & Therapeutics (12 Credits)",
+      "Area C: Elective — Educational Management / Educational Technology / Guidance & Counseling (2 Credits)",
+      "Area D: Master's Research Dissertation & Oral Defense before University Board (14 Credits)",
+      "Area E: Practical I — Preparation as Teacher Educator & Year-Long SLD Casework (16 Credits)",
+      "Area F: Practical II — 4-Week Teacher Education Internship & Community Field Placement (16 Credits)",
+      "Area G: Employability Skills — Academic Leadership & RCI Professional Certification (2 Credits)",
+      "Total 80 Credits & 2,400 Contact Hours across 4 Semesters as per RCI 2024 Framework"
     ],
-    "admissionProcess": "Admissions are processed through university counseling based on merit in qualifying B.Ed Special Education examination."
+    "admissionProcess": "Admissions are processed through university counseling based on merit in qualifying B.Ed Special Education examination following RCI statutory norms."
   },
   {
     "id": "pgdrp",
@@ -107,33 +111,35 @@
     "shortCode": "P.G.D.R.P",
     "category": "Post Graduate Diploma",
     "duration": "1 Year (Regular)",
-    "eligibility": "Master's Degree in Psychology (Regular) with minimum 55% aggregate marks from a recognized university",
+    "eligibility": "B.A. (Psychology regular all 3 years) OR Master's Degree in Psychology / Counseling Psychology (Regular/Distance) with minimum 55% marks (50% for SC/ST/OBC)",
     "affiliation": "Recognized by Rehabilitation Council of India (RCI)",
-    "seats": "12 Seats",
-    "description": "Post Graduate Diploma in Rehabilitation Psychology prepares trained rehabilitation psychologists and counselors to assess, support, and rehabilitate individuals with developmental, neurocognitive, sensory, and psychological challenges.",
+    "seats": "12 Seats (1:5 Faculty Ratio per RCI Registered Psychologist)",
+    "description": "Postgraduate Diploma in Rehabilitation Psychology (P.G.D.R.P.) is an RCI-recognized 1-year clinical training program that trains rehabilitation counselors to assess, support, and counsel individuals with physical, sensory, developmental, and cognitive disabilities, providing direct eligibility for registration on RCI's Central Rehabilitation Register (CRR).",
     "highlights": [
-      "RCI Approved Clinical Rehabilitation Psychology Program",
-      "Qualifies Candidates as Registered Rehabilitation Counselors / Psychologists",
-      "Neurodevelopmental, Cognitive & Behavioral Intervention Training",
-      "Hospital & Clinical Rehabilitation Center Postings",
-      "300+ Supervised Clinical Internship Hours"
+      "RCI Approved 1-Year Clinical Rehabilitation Psychology Course (Revised Framework)",
+      "Direct Entry to Central Rehabilitation Register (CRR) as Certified Rehabilitation Counselor",
+      "1-Month Extra-Institutional Specialty Center Clinical Placement",
+      "Minimum 50 Clinical Case Assessments & Counseling Workups (Adults & Children)",
+      "Supervised by RCI Registered Clinical & Rehabilitation Psychologists (1:5 Faculty Ratio)"
     ],
     "careerOpportunities": [
-      "Registered Rehabilitation Psychologist (CRR Holder)",
-      "Clinical Counselor in Multi-Specialty Hospitals & Rehabilitation Centers",
-      "Child & Adolescent Neuropsychological Assessor",
-      "Consultant in NGOs, Social Welfare Departments & De-addiction Units",
-      "Private Clinical Practice & Rehabilitation Consultation"
+      "Certified Rehabilitation Counselor / Professional (CRR Registration under RCI Act)",
+      "Clinical Rehabilitation Counselor in Hospitals, Mental Health Units & Child Guidance Clinics",
+      "School Counselor & Special Needs Consultant in CBSE, ICSE & International Schools",
+      "Vocational Counselor in Government Disability Centers & Skill Development Councils",
+      "Rehabilitation Consultant in NGOs, CBR Programs & Community Social Welfare Departments",
+      "Private Counseling Practice & Independent Rehabilitation Assessment Clinic"
     ],
     "curriculumHighlights": [
-      "Psychological Assessment & Psychometrics in Rehabilitation",
-      "Biological Bases of Behavior & Clinical Psychopathology",
-      "Counseling & Psychotherapeutic Interventions in Disability",
-      "Community-Based Rehabilitation & Family Guidance",
-      "Supervised Clinical Case Work & Diagnostic Reporting",
-      "Hospital Ward Postings & Practical Viva-Voce"
+      "Paper I: Disability and Rehabilitation (History, Models, Life-Cycle & Legislation) [100 Marks]",
+      "Paper II: Psychosocial Issues in Disability (Stress, Coping, Mental Health & Family) [100 Marks]",
+      "Paper III: Rehabilitation Assessment & Counseling (Psychometrics, CBT & Vocational) [100 Marks]",
+      "Paper IV: Community Based Rehabilitation (CBR, Daily Living & Social Empowerment) [100 Marks]",
+      "Practical: Rehabilitation Interventions & Viva-Voce (Clinical Evaluation) [100 Marks]",
+      "Group B Submission: 5 Fully Worked-Out Counseling Records (Child & Adult Cases) [100 Marks]",
+      "Total 600 Marks (500 Group A + 100 Group B) with 50% Minimum Passing Criteria"
     ],
-    "admissionProcess": "Admissions are administered based on post-graduate psychology merit and counseling in accordance with RCI statutory guidelines."
+    "admissionProcess": "Admissions are conducted through an institutional selection committee based on aggregate marks in qualifying graduation/post-graduation psychology degrees, academic achievements, and counseling as per RCI norms."
   },
   {
     "id": "dhls",
@@ -141,32 +147,43 @@
     "shortCode": "DHLS",
     "category": "Diploma / Clinical Audiology",
     "duration": "1 Year (Regular)",
-    "eligibility": "10+2 / Higher Secondary with PCM / PCB and Above",
+    "eligibility": "10+2 / Higher Secondary with PCM / PCB (No NEET Required)",
     "affiliation": "Recognized by Rehabilitation Council of India (RCI)",
     "seats": "30 Seats (Central NBER-RCI Portal)",
-    "description": "Diploma in Hearing Language and Speech (DHLS) provides comprehensive training in human vocal apparatus, soundwave acoustics, clinical audiology, hearing evaluation, and speech therapy rehabilitation.",
+    "description": "DHLS (Diploma in Hearing, Language and Speech) provides a fast-track, secure entry into the healthcare industry for 12th Science students (both PCM and PCB groups) without the intense competition or long duration of traditional medical degrees. Approved by RCI, this 1-year clinical diploma (60% practical, 40% theory) equips students as skilled technicians in diagnosing and managing communication disorders, with direct lateral entry into 2nd year BASLP.",
     "highlights": [
       "RCI Recognized 1-Year Regular Offline Diploma",
       "Central Admission via NBER-RCI Portal (30 Intake Seats)",
       "Sound-Treated Audiology Instrumentation & Diagnostic Lab",
       "Clinical Speech-Language Pathology & Indian Sign Language",
-      "Comprehensive Hospital & Clinical Field Training"
+      "Comprehensive Hospital & Clinical Field Training",
+      "RCI Approved 1-Year Clinical Diploma (60% Practical, 40% Theory)",
+      "No NEET Exam Required — Admission based on 12th PCM/PCB Merit or RCI Aptitude Test",
+      "Direct Lateral Entry straight into 2nd Year of 4-Year BASLP Degree Course",
+      "Immediate Job Placement in 12 Months as Speech & Hearing Technician",
+      "Sound-Treated Audiology Instrumentation & Clinical Diagnostic Labs",
+      "Scope for Self-Employment: Open Independent Hearing Aid Dispensing Clinic"
     ],
     "careerOpportunities": [
+      "Speech & Hearing Technician / Clinical Assistant in Hospitals & Multi-Specialty ENT Clinics",
+      "Direct Lateral Entry into 2nd Year of 4-Year BASLP (Audiology & Speech-Language Pathology)",
+      "Clinical Assistant in Special Schools (Hearing Impairment, Autism, Speech Delays)",
+      "Technician in Hearing Aid Companies (Diagnostic, Manufacturing & Dispensing Centres)",
+      "Independent Hearing Aid Dispensing Clinic Owner (Self-Employment Scope)",
+      "Rehabilitation Specialist in Government & NGO Disability Initiatives",
       "Audiometric Assistant in ENT Hospitals & Diagnostic Clinics",
-      "Speech-Language Therapy Assistant in Rehabilitation Facilities",
-      "Hearing Aid Dispensing & Fitting Specialist",
-      "Community Hearing Healthcare & Screening Officer",
-      "Communication Instructor in Schools for the Hearing Impaired"
+      "Speech-Language Therapy Assistant in Rehabilitation Facilities"
     ],
     "curriculumHighlights": [
+      "60% Practical Clinical Work & 40% Theoretical Foundation",
       "Anatomy & Physiology of Speech and Hearing Organs",
       "Acoustics & Fundamentals of Sound Measurement",
-      "Basic Audiology & Hearing Loss Assessment",
+      "Clinical Audiology & Hearing Loss Assessment",
+      "Hearing Aid Testing, Troubleshooting, Fitting & Dispensing",
       "Speech Articulation, Fluency & Language Development",
       "Indian Sign Language (ISL) Grammar & Manual Alphabet",
-      "Supervised Audiometric & Speech Therapy Clinical Postings"
+      "Supervised Hospital & Clinical Rehabilitation Center Postings"
     ],
-    "admissionProcess": "Central registration on the NBER-RCI online portal during admissions cycle, followed by institutional document verification and seat confirmation."
+    "admissionProcess": "Admissions are open to 12th Science students (both PCM and PCB groups) with No NEET Exam Required. Enrollment is processed based on 12th-grade merit or RCI online aptitude test through centralized counseling, followed by institutional document verification and seat confirmation."
   }
 ]

@@ -20,10 +20,24 @@ import {
   CalendarCheck,
   Building2,
   CheckCircle,
+  Download,
+  FileDown,
+  ExternalLink,
 } from "lucide-react";
 import PublicLayout from "@/components/PublicLayout";
 import AdmissionEnquiry from "@/components/AdmissionEnquiry";
-import { getCourseOfferings, getCourseById, type CourseOffering } from "@/lib/dataStore";
+import DHLSPathwaysComparison from "@/components/DHLSPathwaysComparison";
+import BedSldSemesterSyllabus from "@/components/BedSldSemesterSyllabus";
+import PgdrpCurriculum from "@/components/PgdrpCurriculum";
+import MedSldSemesterSyllabus from "@/components/MedSldSemesterSyllabus";
+import {
+  getCourseOfferings,
+  getCourseById,
+  getBedSldSyllabus,
+  getPgdrpSyllabus,
+  getMedSldSyllabus,
+  type CourseOffering,
+} from "@/lib/dataStore";
 
 interface PageProps {
   params: Promise<{ id: string }>;
@@ -61,6 +75,9 @@ export default async function CourseDetailPage({ params }: PageProps) {
 
   const allCourses = getCourseOfferings();
   const otherCourses = allCourses.filter((c) => c.id !== id);
+  const bedSldSyllabus = id === "bed-special-sld" ? getBedSldSyllabus() : null;
+  const pgdrpSyllabus = id === "pgdrp" ? getPgdrpSyllabus() : null;
+  const medSldSyllabus = id === "med-special-sld" ? getMedSldSyllabus() : null;
 
   return (
     <PublicLayout>
@@ -122,6 +139,66 @@ export default async function CourseDetailPage({ params }: PageProps) {
                   <ArrowRight className="w-4 h-4" />
                 </a>
 
+                {id === "bed-special-sld" && (
+                  <>
+                    <a
+                      href="#syllabus"
+                      className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#8B1745] hover:bg-[#a01a50] text-white font-bold text-sm shadow-md transition-all cursor-pointer border border-white/20"
+                    >
+                      <BookOpen className="w-4 h-4 text-[#D9AD54]" />
+                      <span>View Semester Syllabus</span>
+                    </a>
+                    <a
+                      href="/docs/BEd_Spl_Ed_SLD_Syllabus_MDU_RCI.pdf"
+                      download="BEd_Spl_Ed_SLD_Syllabus_MDU_RCI.pdf"
+                      className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white/10 hover:bg-white/15 border border-white/20 text-white font-bold text-sm transition-all"
+                    >
+                      <Download className="w-4 h-4 text-[#D9AD54]" />
+                      <span>Download PDF</span>
+                    </a>
+                  </>
+                )}
+
+                {id === "pgdrp" && (
+                  <>
+                    <a
+                      href="#curriculum"
+                      className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#8B1745] hover:bg-[#a01a50] text-white font-bold text-sm shadow-md transition-all cursor-pointer border border-white/20"
+                    >
+                      <BookOpen className="w-4 h-4 text-[#D9AD54]" />
+                      <span>View Course Curriculum</span>
+                    </a>
+                    <a
+                      href="/docs/PGDRP_Revised_032017.pdf"
+                      download="PGDRP_Revised_RCI_Syllabus.pdf"
+                      className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white/10 hover:bg-white/15 border border-white/20 text-white font-bold text-sm transition-all"
+                    >
+                      <Download className="w-4 h-4 text-[#D9AD54]" />
+                      <span>Download PDF</span>
+                    </a>
+                  </>
+                )}
+
+                {id === "med-special-sld" && (
+                  <>
+                    <a
+                      href="#syllabus"
+                      className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#8B1745] hover:bg-[#a01a50] text-white font-bold text-sm shadow-md transition-all cursor-pointer border border-white/20"
+                    >
+                      <BookOpen className="w-4 h-4 text-[#D9AD54]" />
+                      <span>View Master Syllabus</span>
+                    </a>
+                    <a
+                      href="/docs/MEd_Spl_Ed_SLD_Syllabus_RCI.pdf"
+                      download="MEd_Spl_Ed_SLD_Syllabus_RCI.pdf"
+                      className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white/10 hover:bg-white/15 border border-white/20 text-white font-bold text-sm transition-all"
+                    >
+                      <Download className="w-4 h-4 text-[#D9AD54]" />
+                      <span>Download PDF</span>
+                    </a>
+                  </>
+                )}
+
                 <a
                   href="tel:9896302035"
                   className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-white/10 hover:bg-white/15 border border-white/20 text-white font-bold text-sm transition-all"
@@ -177,6 +254,185 @@ export default async function CourseDetailPage({ params }: PageProps) {
                     <div className="text-slate-300 text-[11px] uppercase font-semibold">Mode of Learning</div>
                     <div className="font-bold text-white text-sm">Full-Time Offline / Regular</div>
                   </div>
+                </div>
+
+                {id === "bed-special-sld" && (
+                  <>
+                    <div className="flex items-start gap-3 pt-3 border-t border-white/10">
+                      <FileText className="w-4 h-4 text-[#D9AD54] shrink-0 mt-0.5" />
+                      <div>
+                        <div className="text-slate-300 text-[11px] uppercase font-semibold">Official Syllabus PDF</div>
+                        <a
+                          href="/docs/BEd_Spl_Ed_SLD_Syllabus_MDU_RCI.pdf"
+                          download="BEd_Spl_Ed_SLD_Syllabus_MDU_RCI.pdf"
+                          className="font-bold text-[#D9AD54] hover:underline text-xs flex items-center gap-1 mt-0.5"
+                        >
+                          <Download className="w-3.5 h-3.5" />
+                          <span>Download Syllabus (1.56 MB)</span>
+                        </a>
+                      </div>
+                    </div>
+                    <div className="flex items-start gap-3 pt-3 border-t border-white/10">
+                      <ShieldCheck className="w-4 h-4 text-[#D9AD54] shrink-0 mt-0.5" />
+                      <div>
+                        <div className="text-slate-300 text-[11px] uppercase font-semibold">RCI Regulatory Orders</div>
+                        <div className="space-y-1 mt-1">
+                          <a
+                            href="/docs/approvals/BEd_Spl_Ed_LD_Approval_Letter.pdf"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="font-bold text-[#D9AD54] hover:underline text-[11px] flex items-center gap-1"
+                          >
+                            <ExternalLink className="w-3 h-3" />
+                            <span>RCI Approval Letter (30 Seats)</span>
+                          </a>
+                          <a
+                            href="/docs/approvals/BEd_Spl_Ed_LD_Extension_Approval_Letter.pdf"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-slate-300 hover:text-white text-[11px] flex items-center gap-1"
+                          >
+                            <ExternalLink className="w-3 h-3" />
+                            <span>RCI Extension Letter (to 2030)</span>
+                          </a>
+                        </div>
+                      </div>
+                    </div>
+                  </>
+                )}
+
+                {id === "pgdrp" && (
+                  <>
+                    <div className="flex items-start gap-3 pt-3 border-t border-white/10">
+                      <FileText className="w-4 h-4 text-[#D9AD54] shrink-0 mt-0.5" />
+                      <div>
+                        <div className="text-slate-300 text-[11px] uppercase font-semibold">Official RCI Syllabus PDF</div>
+                        <a
+                          href="/docs/PGDRP_Revised_032017.pdf"
+                          download="PGDRP_Revised_RCI_Syllabus.pdf"
+                          className="font-bold text-[#D9AD54] hover:underline text-xs flex items-center gap-1 mt-0.5"
+                        >
+                          <Download className="w-3.5 h-3.5" />
+                          <span>Download PGDRP PDF (88.6 KB)</span>
+                        </a>
+                      </div>
+                    </div>
+                    <div className="flex items-start gap-3 pt-3 border-t border-white/10">
+                      <ShieldCheck className="w-4 h-4 text-[#D9AD54] shrink-0 mt-0.5" />
+                      <div>
+                        <div className="text-slate-300 text-[11px] uppercase font-semibold">RCI Approval &amp; MDU Order</div>
+                        <div className="space-y-1 mt-1">
+                          <a
+                            href="/docs/approvals/PGDRP_Approval_Letter_RCI.pdf"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="font-bold text-[#D9AD54] hover:underline text-[11px] flex items-center gap-1"
+                          >
+                            <ExternalLink className="w-3 h-3" />
+                            <span>RCI Approval Letter (12 Seats)</span>
+                          </a>
+                          <a
+                            href="/docs/approvals/PGDRP_BEd_MDU_Affiliation_Order.pdf"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-slate-300 hover:text-white text-[11px] flex items-center gap-1"
+                          >
+                            <ExternalLink className="w-3 h-3" />
+                            <span>MDU Affiliation Order (12 Seats)</span>
+                          </a>
+                        </div>
+                      </div>
+                    </div>
+                  </>
+                )}
+
+                {id === "bed-general" && (
+                  <>
+                    <div className="flex items-start gap-3 pt-3 border-t border-white/10">
+                      <FileText className="w-4 h-4 text-[#D9AD54] shrink-0 mt-0.5" />
+                      <div>
+                        <div className="text-slate-300 text-[11px] uppercase font-semibold">Official MDU Syllabus PDF</div>
+                        <a
+                          href="/docs/approvals/BEd_General_MDU_Syllabus.pdf"
+                          download="BEd_General_MDU_Syllabus.pdf"
+                          className="font-bold text-[#D9AD54] hover:underline text-xs flex items-center gap-1 mt-0.5"
+                        >
+                          <Download className="w-3.5 h-3.5" />
+                          <span>Download 2-Yr Syllabus (954 KB)</span>
+                        </a>
+                      </div>
+                    </div>
+                    <div className="flex items-start gap-3 pt-3 border-t border-white/10">
+                      <ShieldCheck className="w-4 h-4 text-[#D9AD54] shrink-0 mt-0.5" />
+                      <div>
+                        <div className="text-slate-300 text-[11px] uppercase font-semibold">NCTE &amp; MDU Approvals</div>
+                        <div className="space-y-1 mt-1">
+                          <a
+                            href="/docs/approvals/NCTE_Recognition_Affiliation_Document.pdf"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="font-bold text-[#D9AD54] hover:underline text-[11px] flex items-center gap-1"
+                          >
+                            <ExternalLink className="w-3 h-3" />
+                            <span>NCTE Order (100 Seats)</span>
+                          </a>
+                          <a
+                            href="/docs/approvals/MDU_Affiliation_Document.pdf"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="text-slate-300 hover:text-white text-[11px] flex items-center gap-1"
+                          >
+                            <ExternalLink className="w-3 h-3" />
+                            <span>MDU Affiliation Compliance (2024)</span>
+                          </a>
+                        </div>
+                      </div>
+                    </div>
+                  </>
+                )}
+
+                {id === "dhls" && (
+                  <div className="flex items-start gap-3 pt-3 border-t border-white/10">
+                    <FileText className="w-4 h-4 text-[#D9AD54] shrink-0 mt-0.5" />
+                    <div>
+                      <div className="text-slate-300 text-[11px] uppercase font-semibold">Official RCI Syllabus PDF</div>
+                      <a
+                        href="/docs/approvals/DHLS_RCI_Curriculum_Syllabus.pdf"
+                        download="DHLS_RCI_Curriculum_Syllabus.pdf"
+                        className="font-bold text-[#D9AD54] hover:underline text-xs flex items-center gap-1 mt-0.5"
+                      >
+                        <Download className="w-3.5 h-3.5" />
+                        <span>Download RCI Syllabus (974 KB)</span>
+                      </a>
+                    </div>
+                  </div>
+                )}
+
+                {id === "med-special-sld" && (
+                  <div className="flex items-start gap-3 pt-3 border-t border-white/10">
+                    <FileText className="w-4 h-4 text-[#D9AD54] shrink-0 mt-0.5" />
+                    <div>
+                      <div className="text-slate-300 text-[11px] uppercase font-semibold">Official Syllabus PDF</div>
+                      <a
+                        href="/docs/MEd_Spl_Ed_SLD_Syllabus_RCI.pdf"
+                        download="MEd_Spl_Ed_SLD_Syllabus_RCI.pdf"
+                        className="font-bold text-[#D9AD54] hover:underline text-xs flex items-center gap-1 mt-0.5"
+                      >
+                        <Download className="w-3.5 h-3.5" />
+                        <span>Download M.Ed. LD PDF (2.14 MB)</span>
+                      </a>
+                    </div>
+                  </div>
+                )}
+
+                {/* Direct Link to Documents Page */}
+                <div className="pt-3 border-t border-white/10 text-center">
+                  <Link
+                    href="/documents"
+                    className="inline-flex items-center gap-1 text-[11px] font-bold text-[#D9AD54] hover:underline"
+                  >
+                    <span>View All 10 Regulatory Documents &amp; Approvals →</span>
+                  </Link>
                 </div>
               </div>
 
@@ -392,6 +648,30 @@ export default async function CourseDetailPage({ params }: PageProps) {
           </div>
         </div>
       </section>
+
+      {/* DHLS vs Traditional Pathways & 12th Science Future Opportunities (Images Comparison) */}
+      {id === "dhls" && <DHLSPathwaysComparison />}
+
+      {/* B.Ed Special Education (SLD) Official Semester-Wise Syllabus (MDU Rohtak / RCI 2024 Framework) */}
+      {id === "bed-special-sld" && bedSldSyllabus && (
+        <div id="syllabus">
+          <BedSldSemesterSyllabus syllabus={bedSldSyllabus} />
+        </div>
+      )}
+
+      {/* P.G.D.R.P. Official Clinical Curriculum & Scheme of Examination (RCI Revised) */}
+      {id === "pgdrp" && pgdrpSyllabus && (
+        <div id="curriculum">
+          <PgdrpCurriculum syllabus={pgdrpSyllabus} />
+        </div>
+      )}
+
+      {/* M.Ed Special Education (SLD) Official Master Curriculum (RCI 2024 Framework) */}
+      {id === "med-special-sld" && medSldSyllabus && (
+        <div id="syllabus">
+          <MedSldSemesterSyllabus syllabus={medSldSyllabus} />
+        </div>
+      )}
 
       {/* 4. Dedicated Course Admission Enquiry Form */}
       <div id="enquiry">

@@ -133,6 +133,7 @@ export default function Navbar() {
     { label: "Campus & Labs", shortLabel: "Campus", href: "/#facilities" },
     { label: "Eligibility & Admission", shortLabel: "Eligibility", href: "/eligibility-admission" },
     { label: "Course Structure", mediumLabel: "Curriculum", shortLabel: "Structure", href: "/course-structure" },
+    { label: "Documents", shortLabel: "Docs", href: "/documents" },
     { label: "Gallery", href: "/gallery" },
     { label: "FAQs", href: "/faqs" },
   ];

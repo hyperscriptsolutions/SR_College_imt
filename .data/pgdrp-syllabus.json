@@ -1,0 +1,147 @@
+{
+  "programTitle": "Postgraduate Diploma in Rehabilitation Psychology (P.G.D.R.P.)",
+  "degree": "P.G.D.R.P.",
+  "framework": "Rehabilitation Council of India (RCI) Norms, Regulations & Course Content (Revised)",
+  "effectiveFrom": "Academic Session 2018-19 onwards (Standard RCI Curriculum)",
+  "duration": "1 Academic Year (Full-Time Regular)",
+  "seats": "12 Seats",
+  "facultyRatio": "1:5 (RCI Registered Rehabilitation / Clinical Psychologist to Candidate Ratio)",
+  "totalMarks": 600,
+  "totalPapers": 4,
+  "totalPractical": 1,
+  "totalSubmissions": 1,
+  "minAttendance": "80%",
+  "passingMarks": "50% in each Theory Paper, Practical/Viva, and Clinical Record Submission",
+  "eligibilityCriteria": [
+    "Bachelor Degree (Regular Mode) with General Psychology courses across all 3 years, OR",
+    "Master Degree in any branch of Psychology (Regular or Distance mode) from a UGC-recognized university, OR",
+    "Master Degree in Counseling Psychology (Regular or Distance mode) from a UGC-recognized university",
+    "Minimum 55% marks in aggregate (50% for SC/ST/OBC category candidates)"
+  ],
+  "clinicalRequirements": [
+    {
+      "title": "Assessment & Workup of Client / Family",
+      "cases": 25,
+      "description": "Full clinical intake, assessment batteries, and functional evaluation."
+    },
+    {
+      "title": "Counseling of Persons / Families with Disability",
+      "cases": 25,
+      "description": "Individual counseling processes (at least 5 cases must be related to children)."
+    },
+    {
+      "title": "Extra-Institutional Clinical Posting",
+      "duration": "1 Month",
+      "description": "Supervised external specialty center attachment during 3rd quarter."
+    },
+    {
+      "title": "Certified Clinical Logbook",
+      "requirement": "Mandatory",
+      "description": "Duly verified and signed by supervising faculty before qualifying examination."
+    }
+  ],
+  "groupA": {
+    "title": "Group A \u2014 Theory & Practical Examination (500 Marks)",
+    "courses": [
+      {
+        "paperNumber": "Paper I",
+        "title": "Disability and Rehabilitation",
+        "duration": "3 Hours",
+        "finalMarks": 70,
+        "internalMarks": 30,
+        "totalMarks": 100,
+        "hours": 60,
+        "description": "History of rehabilitation, models of disability, life-cycle adaptation, disability legislation, and human rights frameworks.",
+        "units": [
+          "Unit I: Introduction \u2014 Overview of profession, history, growth, areas of specialization, epidemiology, national reports & surveys.",
+          "Unit II: Concepts & Theory \u2014 Impairment, disability, handicap, functional capacity, coping, quality of life indicators.",
+          "Unit III: Disability & Rehabilitation \u2014 Enabling-disabling processes, psychological environments, adjustment theories, accommodations.",
+          "Unit IV: Disability through Life-Cycle \u2014 Childhood, adolescence, young adulthood, middle age, and geriatric adaptation.",
+          "Unit V: Ethics & Policy Issues \u2014 RPwD Act 2016, National Trust Act 1999, Mental Healthcare Act 2017, RCI Act, UNCRPD, government welfare schemes."
+        ]
+      },
+      {
+        "paperNumber": "Paper II",
+        "title": "Psychosocial Issues in Disability",
+        "duration": "3 Hours",
+        "finalMarks": 70,
+        "internalMarks": 30,
+        "totalMarks": 100,
+        "hours": 60,
+        "description": "Psychological impact of disability, stress and coping styles, co-morbid mental health conditions, family dynamics, and rehabilitation strategies.",
+        "units": [
+          "Unit I: Stress & Coping Style \u2014 Threat to body image, autonomy, grief, loss, defense mechanisms, adaptation stages.",
+          "Unit II: Mental Health Issues \u2014 Anxiety, depression, adjustment disorders, behavioral problems in children, substance use.",
+          "Unit III: Family Issues \u2014 Impact on marital life, sibling adjustment, caregiver burnout, family-centered support.",
+          "Unit IV: Social & Community Issues \u2014 Societal attitudes, stigma, prejudice, discrimination, accessibility barriers.",
+          "Unit V: Rehabilitation Strategies \u2014 Crisis intervention, peer counseling, support groups, self-help groups, community advocacy."
+        ]
+      },
+      {
+        "paperNumber": "Paper III",
+        "title": "Rehabilitation Assessment and Counseling",
+        "duration": "3 Hours",
+        "finalMarks": 70,
+        "internalMarks": 30,
+        "totalMarks": 100,
+        "hours": 60,
+        "description": "Diagnostic evaluation, psychometric instruments, evidence-based psychotherapeutic and counseling techniques, remedial training, and vocational placement.",
+        "units": [
+          "Unit I: Assessment \u2014 Diagnostic decision-making, cognitive, emotional, behavioral instruments, efficacy evaluation.",
+          "Unit II: Theory & Concepts \u2014 Goals of rehabilitation counseling, counselor role, confidentiality, ethical codes, conflict resolution.",
+          "Unit III: Intervention Approaches \u2014 Person-centered, cognitive-behavioral, existential, behavioral modification, remedial training.",
+          "Unit IV: Specific Interventions \u2014 Assertiveness, anger management, social skills training, crisis counseling, family interventions.",
+          "Unit V: Vocational Counseling \u2014 Aptitude evaluation, interest inventories, job training, sheltered workshops, career placement."
+        ]
+      },
+      {
+        "paperNumber": "Paper IV",
+        "title": "Community Based Rehabilitation (CBR)",
+        "duration": "3 Hours",
+        "finalMarks": 70,
+        "internalMarks": 30,
+        "totalMarks": 100,
+        "hours": 60,
+        "description": "Community outreach paradigms, multi-sectoral rehabilitation, local advocacy, daily living skills training, and social empowerment.",
+        "units": [
+          "Unit I: Goals & Objectives \u2014 CBR definitions, WHO guidelines, equality, solidarity, integration, and human dignity.",
+          "Unit II: Components \u2014 Attitude transformation, education & vocational opportunities, micro-income generation, long-term care.",
+          "Unit III: Role of CBR Professionals \u2014 Community liaison, home-based program supervision, barrier removal, public advocacy.",
+          "Unit IV: Initiatives \u2014 Social counseling, mobility training, activities of daily living (ADL), self-help group formation, school enrolment.",
+          "Unit V: Empowerment Issues \u2014 Social mobilization, political participation, rights-based movements, community self-governance."
+        ]
+      },
+      {
+        "paperNumber": "Practical",
+        "title": "Rehabilitation Interventions and Viva-Voce",
+        "duration": "Clinical Exam",
+        "finalMarks": 70,
+        "internalMarks": 30,
+        "totalMarks": 100,
+        "hours": 180,
+        "description": "Comprehensive live practical examination involving psychological evaluation, case conceptualization, formulation of individualized intervention plan, and oral defense before a Board of Examiners (External + Internal RCI Registered Examiners)."
+      }
+    ]
+  },
+  "groupB": {
+    "title": "Group B \u2014 Submission of Clinical Counseling Records (100 Marks)",
+    "submissions": [
+      {
+        "title": "Five Fully Worked-Out Rehabilitation Counseling Records",
+        "totalMarks": 100,
+        "internalMarks": 0,
+        "finalMarks": 100,
+        "description": "Comprehensive documentation containing detailed intake history, case formulation, problem areas elicited, therapeutic techniques utilized, and session-by-session progress notes.",
+        "breakdown": [
+          "Record 1 & 2: Adult Rehabilitation Cases (Physical, Sensory, or Acquired Disability)",
+          "Record 3 & 4: Child Cases (Developmental Disability, ASD, or Learning Disability)",
+          "Record 5: Child with Multiple Disabilities (Deafblindness, Cerebral Palsy with Sensory Impairment, etc.)"
+        ]
+      }
+    ]
+  },
+  "certification": {
+    "title": "RCI Statutory Professional Registration",
+    "description": "Under Section 13 of the Rehabilitation Council of India Act, successful graduates are directly eligible for registration on the Central Rehabilitation Register (CRR) as Certified Rehabilitation Counselors (Professional), granting national license to practice across hospitals, rehabilitation clinics, and inclusive educational centers."
+  }
+}

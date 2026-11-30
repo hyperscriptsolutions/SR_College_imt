@@ -134,10 +134,26 @@ export const OFFICIAL_COURSES: CourseOffering[] = [
     description:
       "Bachelor of Education in Special Education with specialization in Specific Learning Disabilities (SLD), equipping educators with specialized intervention, remedial education, and inclusive teaching strategies.",
     highlights: [
-      "Rehabilitation Council of India (RCI) Recognized",
+      "Rehabilitation Council of India (RCI) Recognized (2024 Framework)",
+      "Affiliated to Maharshi Dayanand University (MDU), Rohtak",
       "Specialized in Specific Learning Disabilities (SLD / Dyslexia)",
       "Clinical Diagnosis, Screening & Remedial Learning Modules",
-      "Inclusive School Training & Rehabilitation Centers Attachment",
+      "Intensive 10-Week Inclusive School Internship & Teaching Practicum",
+      "Direct Eligibility for RCI Professional CRR Registration",
+    ],
+    curriculumHighlights: [
+      "Semester I: Human Growth, Contemporary India, Introduction to Disabilities & SLD Assessment",
+      "Semester II: Learning & Teaching, School Pedagogy (Maths/Science/SSt & Hindi/English) & TLM",
+      "Semester III: Intervention Strategies for SLD, Assistive Technology & 10-Week School Internship",
+      "Semester IV: Life Skills, EPC (Reading Texts, Arts, Research/Stats) & Dual Special School Internships",
+      "Total 80 Credits & 2,000 Marks across 4 Regular Semesters as per RCI 2024 Framework",
+    ],
+    careerOpportunities: [
+      "Special Educator in Inclusive, CBSE & ICSE Mainstream Schools",
+      "Remedial Educator in Child Guidance Clinics & Hospitals",
+      "Resource Teacher / Cluster Educator under Samagra Shiksha Abhiyan",
+      "Registered Rehabilitation Practitioner under RCI (CRR Registration)",
+      "Private Remedial Consultant & Learning Disability Assessment Specialist",
     ],
   },
   {
@@ -147,17 +163,39 @@ export const OFFICIAL_COURSES: CourseOffering[] = [
     category: "Postgraduate Education",
     duration: "2 Years (Regular)",
     eligibility:
-      "B.Ed. Special Education (SLD) or B.Ed. with Diploma in Special Education (min 50% marks)",
+      "B.Ed. Special Education (SLD / any disability area) with min 50% marks, OR B.Ed. (General) with Diploma in Special Education (min 50% marks), OR 4-Year Integrated B.A./B.Sc. B.Ed. Spl. Ed.",
     affiliation: "Affiliated to MDU, Rohtak & Recognized by RCI",
-    seats: "10 Seats",
+    seats: "10 Seats (1:10 Faculty-Learner Ratio)",
     description:
-      "Master of Education in Special Education focusing on Specific Learning Disabilities (SLD), training advanced special educators, researchers, teacher-educators, and policy implementers.",
+      "Master of Education in Special Education (SLD) is a premier 2-year post-graduate teacher-education program under the RCI 2024 Framework. It equips special educators with advanced diagnostic capabilities, empirical research competencies, clinical supervision, and instructional leadership for appointment as Teacher Educators in B.Ed./D.Ed. colleges.",
     highlights: [
-      "Advanced Post-Graduate Program Recognized by RCI",
-      "Advanced Diagnostic Assessment & Psycho-Educational Research",
-      "Prepares Teacher Educators, Curriculum Developers & Supervisors",
-      "Dissertation, Advanced Practicum & Clinical Internship",
+      "RCI Approved 2-Year Master's Degree (2024 Framework, Effective 2024-25)",
+      "Affiliated to Maharshi Dayanand University (MDU), Rohtak (NAAC 'A+' Grade)",
+      "Prepares Master Teacher Educators for B.Ed. & D.Ed. Training Colleges",
+      "Master's Research Dissertation (14 Credits) with Empirical Field Investigation",
+      "Supervised College Internship (4 Weeks) & Community Field Placement (4 Weeks)",
+      "Direct RCI CRR Registration as Special Educator (Professional) / Teacher Educator",
     ],
+    curriculumHighlights: [
+      "Area A: Core Courses — Educational Developments, Psychology, Research Stats, Curriculum & Perspectives (18 Credits)",
+      "Area B: SLD Specialization — Diagnostic Assessment, Remedial Strategies, Adulthood & Therapeutics (12 Credits)",
+      "Area C: Elective — Educational Management / Educational Technology / Guidance & Counseling (2 Credits)",
+      "Area D: Master's Research Dissertation & Oral Defense before University Board (14 Credits)",
+      "Area E: Practical I — Preparation as Teacher Educator & Year-Long SLD Casework (16 Credits)",
+      "Area F: Practical II — 4-Week Teacher Education Internship & Community Field Placement (16 Credits)",
+      "Area G: Employability Skills — Academic Leadership & RCI Professional Certification (2 Credits)",
+      "Total 80 Credits & 2,400 Contact Hours across 4 Semesters as per RCI 2024 Framework",
+    ],
+    careerOpportunities: [
+      "Assistant Professor / Teacher Educator in B.Ed. & D.Ed. Colleges of Special Education",
+      "Head of Department / Academic Director in Inclusive & Special Schools",
+      "Curriculum & Policy Advisor in State / National Educational Boards",
+      "Director of Clinical Assessment & Diagnostic Research Centers",
+      "Registered Rehabilitation Practitioner under RCI (CRR Registration)",
+      "Direct Pathway to Doctoral (Ph.D.) Research in Special Education",
+    ],
+    admissionProcess:
+      "Admissions are processed through university counseling based on merit in qualifying B.Ed Special Education examination following RCI statutory norms.",
   },
   {
     id: "pgdrp",
@@ -166,17 +204,37 @@ export const OFFICIAL_COURSES: CourseOffering[] = [
     category: "Post Graduate Diploma",
     duration: "1 Year (Regular)",
     eligibility:
-      "Master's Degree in Psychology (Regular) with minimum 55% aggregate marks from a recognized university",
+      "B.A. (Psychology regular all 3 years) OR Master's Degree in Psychology / Counseling Psychology (Regular/Distance) with minimum 55% marks (50% for SC/ST/OBC)",
     affiliation: "Recognized by Rehabilitation Council of India (RCI)",
-    seats: "12 Seats",
+    seats: "12 Seats (1:5 Faculty Ratio per RCI Registered Psychologist)",
     description:
-      "Post Graduate Diploma in Rehabilitation Psychology prepares trained rehabilitation psychologists and counselors to assess, support, and rehabilitate individuals with developmental, neurocognitive, and emotional challenges.",
+      "Postgraduate Diploma in Rehabilitation Psychology (P.G.D.R.P.) is an RCI-recognized 1-year clinical training program that trains rehabilitation counselors to assess, support, and counsel individuals with physical, sensory, developmental, and cognitive disabilities, providing direct eligibility for registration on RCI's Central Rehabilitation Register (CRR).",
     highlights: [
-      "RCI Approved Clinical Rehabilitation Psychology Program",
-      "Qualifies Candidates as Registered Rehabilitation Counselors / Psychologists",
-      "Neurodevelopmental, Cognitive & Behavioral Intervention Training",
-      "Hospital & Clinical Rehabilitation Center Postings",
+      "RCI Approved 1-Year Clinical Rehabilitation Psychology Course (Revised Framework)",
+      "Direct Entry to Central Rehabilitation Register (CRR) as Certified Rehabilitation Counselor",
+      "1-Month Extra-Institutional Specialty Center Clinical Placement",
+      "Minimum 50 Clinical Case Assessments & Counseling Workups (Adults & Children)",
+      "Supervised by RCI Registered Clinical & Rehabilitation Psychologists (1:5 Faculty Ratio)",
     ],
+    curriculumHighlights: [
+      "Paper I: Disability and Rehabilitation (History, Models, Life-Cycle & Legislation) [100 Marks]",
+      "Paper II: Psychosocial Issues in Disability (Stress, Coping, Mental Health & Family) [100 Marks]",
+      "Paper III: Rehabilitation Assessment & Counseling (Psychometrics, CBT & Vocational) [100 Marks]",
+      "Paper IV: Community Based Rehabilitation (CBR, Daily Living & Social Empowerment) [100 Marks]",
+      "Practical: Rehabilitation Interventions & Viva-Voce (Clinical Evaluation) [100 Marks]",
+      "Group B Submission: 5 Fully Worked-Out Counseling Records (Child & Adult Cases) [100 Marks]",
+      "Total 600 Marks (500 Group A + 100 Group B) with 50% Minimum Passing Criteria",
+    ],
+    careerOpportunities: [
+      "Certified Rehabilitation Counselor / Professional (CRR Registration under RCI Act)",
+      "Clinical Rehabilitation Counselor in Hospitals, Mental Health Units & Child Guidance Clinics",
+      "School Counselor & Special Needs Consultant in CBSE, ICSE & International Schools",
+      "Vocational Counselor in Government Disability Centers & Skill Development Councils",
+      "Rehabilitation Consultant in NGOs, CBR Programs & Community Social Welfare Departments",
+      "Private Counseling Practice & Independent Rehabilitation Assessment Clinic",
+    ],
+    admissionProcess:
+      "Admissions are conducted through an institutional selection committee based on aggregate marks in qualifying graduation/post-graduation psychology degrees, academic achievements, and counseling as per RCI norms.",
   },
   {
     id: "dhls",
@@ -184,16 +242,22 @@ export const OFFICIAL_COURSES: CourseOffering[] = [
     shortCode: "DHLS",
     category: "Diploma / Clinical Audiology",
     duration: "1 Year (Regular)",
-    eligibility: "10+2 / Higher Secondary with PCM / PCB and Above",
+    eligibility: "10+2 / Higher Secondary with PCM / PCB (No NEET Required)",
     affiliation: "Recognized by Rehabilitation Council of India (RCI)",
     seats: "30 Seats (Central NBER-RCI Portal)",
     description:
-      "Diploma in Hearing Language and Speech (DHLS) provides comprehensive training in human vocal apparatus, soundwave acoustics, clinical audiology, hearing evaluation, and speech therapy rehabilitation.",
+      "DHLS (Diploma in Hearing, Language and Speech) provides a fast-track, secure entry into the healthcare industry for 12th Science students (both PCM and PCB groups) without the intense competition or long duration of traditional medical degrees. Approved by RCI, this 1-year clinical diploma (60% practical, 40% theory) equips students as skilled technicians in diagnosing and managing communication disorders, with direct lateral entry into 2nd year BASLP.",
     highlights: [
       "RCI Recognized 1-Year Regular Offline Diploma",
       "Central Admission via NBER-RCI Portal (30 Intake Seats)",
       "Sound-Treated Audiology Instrumentation & Diagnostic Lab",
       "Clinical Speech-Language Pathology & Indian Sign Language",
+      "RCI Approved 1-Year Clinical Diploma (60% Practical, 40% Theory)",
+      "No NEET Exam Required — 12th PCM/PCB Merit or RCI Aptitude Test",
+      "Direct Lateral Entry straight into 2nd Year of 4-Year BASLP Degree Course",
+      "Immediate Job Placement in 12 Months as Speech & Hearing Technician",
+      "Sound-Treated Audiology Instrumentation & Clinical Diagnostic Labs",
+      "Scope for Self-Employment: Open Independent Hearing Aid Dispensing Clinic",
     ],
   },
 ];
@@ -420,6 +484,231 @@ export function saveCurriculum(curriculum: SemesterData[]): SemesterData[] {
   writeJsonFile("curriculum.json", curriculum);
   updateContentTimestamp();
   return curriculum;
+}
+
+// -------------------------------------------------------------
+// 2B. B.Ed Special Education (SLD) Semester Syllabus (RCI / MDU 2024-26)
+// -------------------------------------------------------------
+export interface BedSldCoursePaper {
+  code: string;
+  title: string;
+  category: string;
+  credits: number;
+  hours: number;
+  internalMarks: number;
+  externalMarks: number;
+  totalMarks: number;
+  examDuration: string;
+  isExternalExam?: boolean;
+  description: string;
+  units?: string[];
+  electives?: { code: string; title: string }[];
+}
+
+export interface BedSldSemester {
+  semesterNumber: number;
+  semesterName: string;
+  tagline: string;
+  credits: number;
+  totalMarks: number;
+  courses: BedSldCoursePaper[];
+}
+
+export interface BedSldSyllabus {
+  programTitle: string;
+  degree: string;
+  framework: string;
+  university: string;
+  effectiveSession: string;
+  duration: string;
+  totalCredits: number;
+  totalMarks: number;
+  creditsPerSemester: number;
+  marksPerSemester: number;
+  semesters: BedSldSemester[];
+}
+
+export function getBedSldSyllabus(): BedSldSyllabus | null {
+  ensureDirectory();
+  const filePath = path.join(DATA_DIR, "bed-sld-syllabus.json");
+  if (!fs.existsSync(filePath)) {
+    return null;
+  }
+  try {
+    const raw = fs.readFileSync(filePath, "utf-8");
+    return JSON.parse(raw) as BedSldSyllabus;
+  } catch (err) {
+    console.error("Error reading bed-sld-syllabus.json:", err);
+    return null;
+  }
+}
+
+// -------------------------------------------------------------
+// 2C. P.G.D.R.P. Syllabus & Clinical Framework (RCI Revised)
+// -------------------------------------------------------------
+export interface PgdrpCourse {
+  paperNumber: string;
+  title: string;
+  duration: string;
+  finalMarks: number;
+  internalMarks: number;
+  totalMarks: number;
+  hours: number;
+  description: string;
+  units?: string[];
+}
+
+export interface PgdrpClinicalReq {
+  title: string;
+  cases?: number;
+  duration?: string;
+  requirement?: string;
+  description: string;
+}
+
+export interface PgdrpSubmission {
+  title: string;
+  totalMarks: number;
+  internalMarks: number;
+  finalMarks: number;
+  description: string;
+  breakdown: string[];
+}
+
+export interface PgdrpSyllabus {
+  programTitle: string;
+  degree: string;
+  framework: string;
+  effectiveFrom: string;
+  duration: string;
+  seats: string;
+  facultyRatio: string;
+  totalMarks: number;
+  totalPapers: number;
+  totalPractical: number;
+  totalSubmissions: number;
+  minAttendance: string;
+  passingMarks: string;
+  eligibilityCriteria: string[];
+  clinicalRequirements: PgdrpClinicalReq[];
+  groupA: {
+    title: string;
+    courses: PgdrpCourse[];
+  };
+  groupB: {
+    title: string;
+    submissions: PgdrpSubmission[];
+  };
+  certification: {
+    title: string;
+    description: string;
+  };
+}
+
+export function getPgdrpSyllabus(): PgdrpSyllabus | null {
+  ensureDirectory();
+  const filePath = path.join(DATA_DIR, "pgdrp-syllabus.json");
+  if (!fs.existsSync(filePath)) {
+    return null;
+  }
+  try {
+    const raw = fs.readFileSync(filePath, "utf-8");
+    return JSON.parse(raw) as PgdrpSyllabus;
+  } catch (err) {
+    console.error("Error reading pgdrp-syllabus.json:", err);
+    return null;
+  }
+}
+
+// -------------------------------------------------------------
+// 2c. M.Ed. Special Education (SLD) Detailed Syllabus
+// -------------------------------------------------------------
+export interface MedSldCourse {
+  code: string;
+  title: string;
+  credits: number;
+  hours: number;
+  description: string;
+}
+
+export interface MedSldArea {
+  code: string;
+  title: string;
+  credits: number;
+  hours: number;
+  courses: MedSldCourse[];
+}
+
+export interface MedSldSyllabus {
+  programTitle: string;
+  degree: string;
+  framework: string;
+  effectiveFrom: string;
+  duration: string;
+  seats: string;
+  facultyRatio: string;
+  totalCredits: number;
+  totalHours: number;
+  passingCriteria: string;
+  minAttendance: string;
+  eligibilityCriteria: string[];
+  areas: MedSldArea[];
+  certification: {
+    title: string;
+    description: string;
+  };
+}
+
+export function getMedSldSyllabus(): MedSldSyllabus | null {
+  ensureDirectory();
+  const filePath = path.join(DATA_DIR, "med-sld-syllabus.json");
+  if (!fs.existsSync(filePath)) {
+    return null;
+  }
+  try {
+    const raw = fs.readFileSync(filePath, "utf-8");
+    return JSON.parse(raw) as MedSldSyllabus;
+  } catch (err) {
+    console.error("Error reading med-sld-syllabus.json:", err);
+    return null;
+  }
+}
+
+// -------------------------------------------------------------
+// 2d. Official Regulatory Approvals & Documents Store
+// -------------------------------------------------------------
+export interface OfficialDocument {
+  id: string;
+  title: string;
+  category: string;
+  program: string;
+  courseId: string;
+  authority: string;
+  orderNumber: string;
+  dated: string;
+  intake?: string;
+  validity: string;
+  description: string;
+  fileUrl: string;
+  originalFileName: string;
+  fileSize: string;
+  pages: number;
+  featured: boolean;
+}
+
+export function getOfficialDocuments(): OfficialDocument[] {
+  ensureDirectory();
+  const filePath = path.join(DATA_DIR, "documents.json");
+  if (!fs.existsSync(filePath)) {
+    return [];
+  }
+  try {
+    const raw = fs.readFileSync(filePath, "utf-8");
+    return JSON.parse(raw) as OfficialDocument[];
+  } catch (err) {
+    console.error("Error reading documents.json:", err);
+    return [];
+  }
 }
 
 // -------------------------------------------------------------

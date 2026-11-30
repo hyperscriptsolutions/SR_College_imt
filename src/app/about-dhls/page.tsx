@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import AboutDHLS from "@/components/AboutDHLS";
 import DHLSJourney from "@/components/DHLSJourney";
+import DHLSPathwaysComparison from "@/components/DHLSPathwaysComparison";
 import PublicLayout from "@/components/PublicLayout";
 import { getCourseContent } from "@/lib/dataStore";
 
@@ -51,6 +52,7 @@ export default function AboutDHLSPage() {
 
           <p className="max-w-3xl mx-auto text-base sm:text-lg text-slate-200 leading-relaxed mb-8">
             The <strong className="text-white">Diploma in Hearing Language and Speech (DHLS)</strong> is an offline, regular 1-year diploma course recognised by the Rehabilitation Council of India (RCI), structured around the science of human voice production, hearing evaluation, and verbal communication.
+            The <strong className="text-white">DHLS (Diploma in Hearing, Language and Speech)</strong> is highly beneficial for 12th Science students (both PCM and PCB groups) because it provides a fast-track, secure entry into the healthcare industry without the intense competition or long duration of traditional medical degrees. Approved by the Rehabilitation Council of India (RCI).
           </p>
 
           {/* Key Reference Stats Chips */}
@@ -58,10 +60,12 @@ export default function AboutDHLSPage() {
             <div className="flex items-center gap-2 px-4 py-2 rounded-xl bg-white/10 border border-white/15 backdrop-blur-xs">
               <Clock className="w-4 h-4 text-[#D9AD54]" />
               <span>Duration: <strong>{content.duration || "1 Year (Regular)"}</strong></span>
+              <span>Duration: <strong>1 Year (60% Practical)</strong></span>
             </div>
             <div className="flex items-center gap-2 px-4 py-2 rounded-xl bg-white/10 border border-white/15 backdrop-blur-xs">
               <GraduationCap className="w-4 h-4 text-[#D9AD54]" />
               <span>Eligibility: <strong>{content.eligibility || "12th (PCM / PCB) & Above"}</strong></span>
+              <span>Eligibility: <strong>12th Science (PCM/PCB) • No NEET</strong></span>
             </div>
             <div className="flex items-center gap-2 px-4 py-2 rounded-xl bg-white/10 border border-white/15 backdrop-blur-xs">
               <Laptop className="w-4 h-4 text-[#D9AD54]" />
@@ -245,6 +249,9 @@ export default function AboutDHLSPage() {
           </div>
         </div>
       </section>
+
+      {/* Direct Comparison: DHLS vs Traditional Medical & 5 Future Pathways */}
+      <DHLSPathwaysComparison />
 
       {/* Section 2: Core 3 Pillars (AboutDHLS component) */}
       <AboutDHLS />

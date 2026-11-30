@@ -1,0 +1,213 @@
+{
+  "programTitle": "Master of Education - Special Education (Specific Learning Disability) [M.Ed. Spl. Ed. (SLD)]",
+  "degree": "M.Ed. Special Education (SLD)",
+  "framework": "Rehabilitation Council of India (RCI) 2024 Norms, Regulations & Course Content",
+  "effectiveFrom": "Academic Session 2024-25 onwards (NCrF 2023 Aligned)",
+  "duration": "2 Academic Years (4 Semesters, Full-Time Regular)",
+  "seats": "10 Seats",
+  "facultyRatio": "1:10 (Faculty to Learner Ratio as per RCI Norms)",
+  "totalCredits": 80,
+  "totalHours": 2400,
+  "passingCriteria": "Minimum 50% Marks or Grade B in all theory courses, clinical practicals, internships, and dissertation",
+  "minAttendance": "At least 200 working days per year (36 hours per week)",
+  "eligibilityCriteria": [
+    "B.Ed. Special Education (SLD / any disability area) with minimum 50% marks from a recognized university, OR",
+    "B.Ed. (General) with Diploma in Special Education (min 50% marks) recognized by RCI, OR",
+    "Integrated B.A. B.Ed. / B.Sc. B.Ed. Special Education (4-Year Program) with minimum 50% marks"
+  ],
+  "areas": [
+    {
+      "code": "Area A",
+      "title": "Core Courses (18 Credits | 540 Hours)",
+      "credits": 18,
+      "hours": 540,
+      "courses": [
+        {
+          "code": "A1",
+          "title": "Developments in Education and Special Education",
+          "credits": 3,
+          "hours": 90,
+          "description": "Evolution of educational philosophy, national policies (NEP 2020, RPwD Act 2016), human rights frameworks, and inclusive paradigms."
+        },
+        {
+          "code": "A2",
+          "title": "Psychology of Development and Learning",
+          "credits": 3,
+          "hours": 90,
+          "description": "Advanced developmental neurobiology, cognitive processing, constructivist learning, metacognition, and emotional intelligence."
+        },
+        {
+          "code": "A3",
+          "title": "Research Methodology and Statistics",
+          "credits": 3,
+          "hours": 90,
+          "description": "Educational research paradigms, experimental & non-experimental designs, psychometrics, inferential statistics, SPSS/data analysis."
+        },
+        {
+          "code": "A4",
+          "title": "Curriculum Development and Educational Evaluation",
+          "credits": 3,
+          "hours": 90,
+          "description": "Universal Design for Learning (UDL), curricular adaptation, competency-based assessment, and rubric-driven educational evaluation."
+        },
+        {
+          "code": "A5",
+          "title": "Equitable and Inclusive Education",
+          "credits": 3,
+          "hours": 90,
+          "description": "Systemic barriers removal, differentiated instruction, co-teaching models, and policy implementation for equitable classrooms."
+        },
+        {
+          "code": "A6",
+          "title": "Perspectives in Teacher Education",
+          "credits": 3,
+          "hours": 90,
+          "description": "Teacher education policies, mentoring student-teachers, instructional coaching, and institutional leadership in special education."
+        }
+      ]
+    },
+    {
+      "code": "Area B",
+      "title": "Disability Specialization Courses \u2014 SLD (12 Credits | 360 Hours)",
+      "credits": 12,
+      "hours": 360,
+      "courses": [
+        {
+          "code": "B1",
+          "title": "Identification, Assessment and Needs of Persons with Specific Learning Disabilities",
+          "credits": 3,
+          "hours": 90,
+          "description": "Standardized psychological test batteries (WISC, NIMHANS SLD, Woodcock-Johnson), informal diagnostic probes, error analysis, and certification."
+        },
+        {
+          "code": "B2",
+          "title": "Curriculum and Teaching Strategies for Persons with Specific Learning Disabilities",
+          "credits": 3,
+          "hours": 90,
+          "description": "Multisensory remedial reading (Orton-Gillingham), phonological drills, writing mechanics, dyscalculia interventions, and executive functioning strategies."
+        },
+        {
+          "code": "B3",
+          "title": "Adulthood and Family Issues of Persons with Specific Learning Disabilities",
+          "credits": 3,
+          "hours": 90,
+          "description": "Adolescent-to-adult transition planning, vocational placement, independent living skills, family counseling, and self-advocacy."
+        },
+        {
+          "code": "B4",
+          "title": "Therapeutics and Assistive Devices for Persons with Specific Learning Disabilities",
+          "credits": 3,
+          "hours": 90,
+          "description": "Speech-language therapy, occupational therapy integration, SETT/WATI assistive technology frameworks, speech-to-text apps, and digital organizers."
+        }
+      ]
+    },
+    {
+      "code": "Area C",
+      "title": "Elective Courses (Select Any One: 2 Credits | 60 Hours)",
+      "credits": 2,
+      "hours": 60,
+      "courses": [
+        {
+          "code": "C1",
+          "title": "Educational Management",
+          "credits": 2,
+          "hours": 60,
+          "description": "Institutional leadership, resource mobilization, administrative supervision, and total quality management in special education."
+        },
+        {
+          "code": "C2",
+          "title": "Educational Technology",
+          "credits": 2,
+          "hours": 60,
+          "description": "E-learning frameworks, smart classroom technologies, multimedia courseware authoring, and accessibility standards."
+        },
+        {
+          "code": "C3",
+          "title": "Guidance and Counseling",
+          "credits": 2,
+          "hours": 60,
+          "description": "School counseling paradigms, psycho-educational assessments, behavioral modification, and career guidance."
+        }
+      ]
+    },
+    {
+      "code": "Area D",
+      "title": "Masters Research Dissertation (14 Credits | 420 Hours)",
+      "credits": 14,
+      "hours": 420,
+      "courses": [
+        {
+          "code": "D1 & D2",
+          "title": "Research Dissertation & Oral Viva-Voce Defense",
+          "credits": 14,
+          "hours": 420,
+          "description": "Independent empirical research project including synopsis formulation, ethical clearance, field data collection, statistical modeling, thesis dissertation writing, and defense before external university examiners."
+        }
+      ]
+    },
+    {
+      "code": "Area E",
+      "title": "Practical I \u2014 Teacher Educator Preparation & Clinical Training (16 Credits | 480 Hours)",
+      "credits": 16,
+      "hours": 480,
+      "courses": [
+        {
+          "code": "E1",
+          "title": "Preparation as a Teacher Educator",
+          "credits": 8,
+          "hours": 240,
+          "description": "Delivering approved theory lectures to B.Ed. Spl. Ed. trainees, mentoring B.Ed. student-teachers, and supervising 10+ practice teaching lessons."
+        },
+        {
+          "code": "E2",
+          "title": "Disability Specific Clinical Training (SLD)",
+          "credits": 8,
+          "hours": 240,
+          "description": "Year-long clinical casework with an SLD learner (TMTs, standardized batteries, IEP execution), systematic behavior management plan, and clinical viva-voce."
+        }
+      ]
+    },
+    {
+      "code": "Area F",
+      "title": "Practical II \u2014 Field Engagement & Institutional Internship (16 Credits | 480 Hours)",
+      "credits": 16,
+      "hours": 480,
+      "courses": [
+        {
+          "code": "F1",
+          "title": "Internship as a Teacher Educator (College Placement)",
+          "credits": 8,
+          "hours": 240,
+          "description": "4-week compulsory full-time placement in a recognized B.Ed. Special Education training college: conducting lectures, supervising practicums, administrative duties."
+        },
+        {
+          "code": "F2",
+          "title": "Field Engagement & Community Internship (SLD)",
+          "credits": 8,
+          "hours": 240,
+          "description": "4-week field placement in rehabilitation organizations, NGOs, or CBR projects: parent workshops, community awareness, teacher training in SLD identification."
+        }
+      ]
+    },
+    {
+      "code": "Area G",
+      "title": "Employability Skills (2 Credits | 60 Hours)",
+      "credits": 2,
+      "hours": 60,
+      "courses": [
+        {
+          "code": "G",
+          "title": "Professional Employability & Leadership Skills",
+          "credits": 2,
+          "hours": 60,
+          "description": "Academic CV development, research publication ethics, faculty interview preparation, RCI CRR renewal procedures, and leadership skills."
+        }
+      ]
+    }
+  ],
+  "certification": {
+    "title": "Central Rehabilitation Register (CRR) Teacher Educator Certification",
+    "description": "Mandated under Section 13 of the RCI Act, successful graduates obtain CRR professional registration as Special Educator (Professional) and Master Teacher Educator, qualifying them for faculty appointments in B.Ed./D.Ed. teacher training colleges, administrative headships, and senior clinical positions across India."
+  }
+}

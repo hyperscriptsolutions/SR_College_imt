@@ -75,10 +75,16 @@ export default function EligibilityAdmissionPage() {
           <div className="p-4 rounded-2xl bg-white border border-[#D9AD54]/40 flex items-start gap-3.5 text-xs sm:text-sm text-[#263238] shadow-2xs leading-relaxed">
             <AlertCircle className="w-5 h-5 text-[#B88B2E] flex-shrink-0 mt-0.5" />
             <div>
-              <strong className="font-bold text-[#172A50] block mb-1">
+              <strong>
                 Central NBER-RCI Admission Notice (30 Seats Intake):
               </strong>
-              DHLS has an intake capacity of 30 seats. Admissions are conducted centrally through registration on the NBER-RCI portal, generally during the months of August to October. Candidates must complete the online registration process and follow the prescribed counselling and admission procedure. S.R College of Education, Rohtak assists candidates with verified schedule updates and admission desk counseling.
+              {" "}DHLS has an intake capacity of 30 seats. Admissions are conducted centrally through registration on the NBER-RCI portal, generally during the months of August to October. Candidates must complete the online registration process and follow the prescribed counselling and admission procedure. S.R College of Education, Rohtak assists candidates with verified schedule updates and admission desk counseling.
+              <div className="mt-2 pt-2 border-t border-[#E8E2D8]/60 flex items-center gap-1.5 text-xs">
+                <span className="text-[#718096]">Official RCI, NCTE &amp; MDU Approvals:</span>
+                <Link href="/documents" className="text-[#8B1745] font-bold hover:underline">
+                  View All Regulatory Documents &amp; Approval Letters →
+                </Link>
+              </div>
             </div>
           </div>
         </div>

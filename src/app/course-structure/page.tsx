@@ -8,6 +8,7 @@ import {
   ArrowRight,
   AlertCircle,
   Sparkles,
+  Download,
 } from "lucide-react";
 import CourseStructure from "@/components/CourseStructure";
 import PublicLayout from "@/components/PublicLayout";
@@ -57,6 +58,57 @@ export default function CourseStructurePage() {
               <Award className="w-4 h-4 text-[#D9AD54]" />
               <span>Evaluation: <strong>Assessments, Projects &amp; Viva</strong></span>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Program Switcher Banner */}
+      <section className="bg-white border-b border-[#E8E2D8] py-4">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center justify-between gap-4">
+          <div className="flex items-center gap-3">
+            <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse" />
+            <span className="text-xs sm:text-sm font-semibold text-[#172A50]">
+              Official RCI Syllabi Available: <strong>B.Ed Spl. Ed. (SLD)</strong>, <strong>M.Ed Spl. Ed. (SLD)</strong> &amp; <strong>P.G.D.R.P.</strong>
+            </span>
+          </div>
+          <div className="flex flex-wrap items-center gap-2.5">
+            <Link
+              href="/courses/bed-special-sld#syllabus"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#172A50] hover:bg-[#26345B] text-white text-xs font-bold transition-all shadow-xs"
+            >
+              <BookMarked className="w-3.5 h-3.5 text-[#D9AD54]" />
+              <span>B.Ed Spl. Ed. (SLD)</span>
+            </Link>
+            <Link
+              href="/courses/med-special-sld#syllabus"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#26345B] hover:bg-[#1E3563] text-white text-xs font-bold transition-all shadow-xs"
+            >
+              <BookMarked className="w-3.5 h-3.5 text-[#D9AD54]" />
+              <span>M.Ed Spl. Ed. (SLD)</span>
+            </Link>
+            <a
+              href="/docs/MEd_Spl_Ed_SLD_Syllabus_RCI.pdf"
+              download="MEd_Spl_Ed_SLD_Syllabus_RCI.pdf"
+              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-[#172A50] text-xs font-bold transition-all border border-slate-200"
+            >
+              <Download className="w-3.5 h-3.5 text-[#D9AD54]" />
+              <span>M.Ed PDF</span>
+            </a>
+            <Link
+              href="/courses/pgdrp#curriculum"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-[#8B1745] hover:bg-[#a01a50] text-white text-xs font-bold transition-all shadow-xs"
+            >
+              <BookMarked className="w-3.5 h-3.5 text-[#D9AD54]" />
+              <span>P.G.D.R.P. Syllabus</span>
+            </Link>
+            <a
+              href="/docs/PGDRP_Revised_032017.pdf"
+              download="PGDRP_Revised_RCI_Syllabus.pdf"
+              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-[#172A50] text-xs font-bold transition-all border border-slate-200"
+            >
+              <Download className="w-3.5 h-3.5 text-[#8B1745]" />
+              <span>PGDRP PDF</span>
+            </a>
           </div>
         </div>
       </section>

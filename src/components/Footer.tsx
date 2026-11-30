@@ -113,6 +113,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/documents" className="text-[#D9AD54] hover:underline font-semibold flex items-center gap-1 transition-colors">
+                  <span>Official Documents &amp; Approvals</span>
+                </Link>
+              </li>
+              <li>
                 <Link href="/faqs" className="hover:text-[#D9AD54] transition-colors">
                   FAQs
                 </Link>

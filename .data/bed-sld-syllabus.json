@@ -1,0 +1,477 @@
+{
+  "programTitle": "Bachelor of Education - Special Education (Special Learning Disability) [B.Ed. Spl. Ed. (SLD)]",
+  "degree": "B.Ed. Special Education (SLD)",
+  "framework": "Rehabilitation Council of India (RCI), 2024 Curriculum and Credit Framework",
+  "university": "Maharshi Dayanand University (MDU), Rohtak (NAAC A+ Grade)",
+  "effectiveSession": "2025-26 onwards",
+  "duration": "2 Years (4 Semesters)",
+  "totalCredits": 80,
+  "totalMarks": 2000,
+  "creditsPerSemester": 20,
+  "marksPerSemester": 500,
+  "semesters": [
+    {
+      "semesterNumber": 1,
+      "semesterName": "Semester I",
+      "tagline": "Foundations of Human Growth, Disability Studies & SLD Assessment",
+      "credits": 20,
+      "totalMarks": 500,
+      "courses": [
+        {
+          "code": "25SEUG201CPC1",
+          "title": "Human Growth & Development",
+          "category": "Core Paper (CPC)",
+          "credits": 2,
+          "hours": 60,
+          "internalMarks": 10,
+          "externalMarks": 40,
+          "totalMarks": 50,
+          "examDuration": "1:30 Hours",
+          "description": "Explores developmental stages from infancy to adolescence, psychodynamic, behaviorist, humanistic, and cognitive theories, and their realistic application in special educational settings.",
+          "units": [
+            "Unit 1: Approaches to Human Development & Developmental Stages",
+            "Unit 2: Theoretical Perspectives (Freud, Erikson, Pavlov, Skinner, Maslow, Vygotsky, Piaget, Bronfenbrenner)",
+            "Unit 3: Prenatal and Early Years (0-8 Years) & Milestones",
+            "Unit 4: Early Adolescence (9-18 Years), Puberty & Metacognition"
+          ]
+        },
+        {
+          "code": "25SEUG201CPC2",
+          "title": "Contemporary India and Education",
+          "category": "Core Paper (CPC)",
+          "credits": 2,
+          "hours": 60,
+          "internalMarks": 10,
+          "externalMarks": 40,
+          "totalMarks": 50,
+          "examDuration": "1:30 Hours",
+          "description": "Constitutional provisions, policy frameworks (NEP 2020, RTE Act 2009, NCF 2023), equity, diversity, and educational reforms in modern India.",
+          "units": [
+            "Unit 1: Philosophical and Sociological Foundations of Education in India",
+            "Unit 2: Constitutional Provisions, Human Rights & Educational Policies",
+            "Unit 3: Issues of Diversity, Social Justice & Marginalized Groups",
+            "Unit 4: Contemporary Initiatives & Reforms in Inclusive School Education"
+          ]
+        },
+        {
+          "code": "25SEUG201CDC1",
+          "title": "Introduction to Disabilities",
+          "category": "Cross Disability & Inclusion (CDC)",
+          "credits": 2,
+          "hours": 60,
+          "internalMarks": 10,
+          "externalMarks": 40,
+          "totalMarks": 50,
+          "examDuration": "1:30 Hours",
+          "description": "Comprehensive overview of 21 disabilities specified under RPwD Act 2016, etiologies, screening, prevention, and early identification.",
+          "units": [
+            "Unit 1: Understanding Impairment, Disability & Handicap (RPwD Act 2016)",
+            "Unit 2: Sensory, Physical & Neuro-Developmental Disabilities",
+            "Unit 3: Multiple Disabilities, Mental Illness & Blood Disorders",
+            "Unit 4: Prevention, Early Intervention & Community Sensitization"
+          ]
+        },
+        {
+          "code": "25SEUG201CDC2",
+          "title": "Introduction to Education of Students with Disabilities",
+          "category": "Cross Disability & Inclusion (CDC)",
+          "credits": 2,
+          "hours": 60,
+          "internalMarks": 10,
+          "externalMarks": 40,
+          "totalMarks": 50,
+          "examDuration": "1:30 Hours",
+          "description": "Historical evolution of special education, integrated to inclusive schooling, pedagogical accommodations, and universal design for learning.",
+          "units": [
+            "Unit 1: Historical Perspectives: Segregation, Integration to Inclusive Education",
+            "Unit 2: Models of Disability & Rights-Based Frameworks",
+            "Unit 3: Educational Provisions & Support Systems in Mainstream Schools",
+            "Unit 4: Teacher Roles, Collaboration & Multidisciplinary Teams"
+          ]
+        },
+        {
+          "code": "25SEUG201DSSLDT1",
+          "title": "Identification of Children with SLD and Assessment of Needs",
+          "category": "Disability Specialization (SLD)",
+          "credits": 2,
+          "hours": 60,
+          "internalMarks": 10,
+          "externalMarks": 40,
+          "totalMarks": 50,
+          "examDuration": "1:30 Hours",
+          "description": "In-depth diagnostic assessment tools, screening checklists, psycho-educational batteries, curriculum-based measurement for dyslexia, dysgraphia, and dyscalculia.",
+          "units": [
+            "Unit 1: Concept, Definition & Sub-types of Specific Learning Disabilities (SLD)",
+            "Unit 2: Cognitive, Linguistic & Perceptual Characteristics of SLD",
+            "Unit 3: Formal & Informal Assessment Tools & Screening Batteries",
+            "Unit 4: Psycho-Educational Profiling, Reporting & Individualized Education Need Assessment"
+          ]
+        },
+        {
+          "code": "25SEUG201DSSLDP1",
+          "title": "Visits & Writing Reports (Special Schools, Therapy Centres, Rehabilitation Organisations & Inclusive Schools)",
+          "category": "Field Engagement Practicum",
+          "credits": 2,
+          "hours": 60,
+          "internalMarks": 0,
+          "externalMarks": 50,
+          "totalMarks": 50,
+          "examDuration": "3:00 Hours",
+          "isExternalExam": true,
+          "description": "Institutional fieldwork across clinical therapy centres, specialized LD schools, rehabilitation setups, and inclusive classrooms with structured reflective reporting."
+        },
+        {
+          "code": "25SEUG201DSSLDP2",
+          "title": "Classroom Observation at Different Levels & Different Subjects - (IEP) (SLD)",
+          "category": "Practical / IEP Practicum",
+          "credits": 2,
+          "hours": 60,
+          "internalMarks": 0,
+          "externalMarks": 50,
+          "totalMarks": 50,
+          "examDuration": "3:00 Hours",
+          "isExternalExam": true,
+          "description": "Systematic classroom observation across primary and secondary stages, tracking student attention, academic hurdles, and formulation of baseline data for IEP."
+        },
+        {
+          "code": "25SEUG201DSSLDP5",
+          "title": "Supportive Skill Training (Assistive Technology, Functional Academic Skills, etc.) (SLD)",
+          "category": "Clinical / Lab Practicum",
+          "credits": 6,
+          "hours": 180,
+          "internalMarks": 0,
+          "externalMarks": 150,
+          "totalMarks": 150,
+          "examDuration": "3:00 Hours",
+          "isExternalExam": true,
+          "description": "Hands-on practical training in assistive hardware and software, multisensory instructional tools, phonological awareness programs, and functional academic drills for SLD learners."
+        }
+      ]
+    },
+    {
+      "semesterNumber": 2,
+      "semesterName": "Semester II",
+      "tagline": "Pedagogic Methodologies, Inclusive Strategies & TLM Development",
+      "credits": 20,
+      "totalMarks": 500,
+      "courses": [
+        {
+          "code": "25SEUG201CPC3",
+          "title": "Learning, Teaching and Assessment",
+          "category": "Core Paper (CPC)",
+          "credits": 2,
+          "hours": 60,
+          "internalMarks": 10,
+          "externalMarks": 40,
+          "totalMarks": 50,
+          "examDuration": "1:30 Hours",
+          "description": "Cognitive processes in learning, constructivist models, motivational paradigms, formative and summative assessment strategies for diverse learners."
+        },
+        {
+          "code": "25SEUG202CPC4 (A/B/C)",
+          "title": "Pedagogy of School Subject - Group I (Select any One: Mathematics / Science / Social Studies)",
+          "category": "Pedagogy Elective I",
+          "credits": 2,
+          "hours": 60,
+          "internalMarks": 10,
+          "externalMarks": 40,
+          "totalMarks": 50,
+          "examDuration": "1:30 Hours",
+          "description": "Curricular approaches, instructional planning, problem-solving techniques, and remedial teaching methodologies in chosen subject domain.",
+          "electives": [
+            {
+              "code": "25SEUG202CPC4A",
+              "title": "Pedagogy of Teaching Mathematics"
+            },
+            {
+              "code": "25SEUG202CPC4B",
+              "title": "Pedagogy of Teaching Science"
+            },
+            {
+              "code": "25SEUG202CPC4C",
+              "title": "Pedagogy of Teaching Social Studies"
+            }
+          ]
+        },
+        {
+          "code": "25SEUG202CPC5 (A/B)",
+          "title": "Pedagogy of School Subject - Group II (Select any One: Hindi / English)",
+          "category": "Pedagogy Elective II",
+          "credits": 2,
+          "hours": 60,
+          "internalMarks": 10,
+          "externalMarks": 40,
+          "totalMarks": 50,
+          "examDuration": "1:30 Hours",
+          "description": "Language acquisition, phonetic decoding, syntax, semantic comprehension, reading fluency, and writing pedagogy adapted for children with SLD.",
+          "electives": [
+            {
+              "code": "25SEUG202CPC5A",
+              "title": "Pedagogy of Teaching Hindi"
+            },
+            {
+              "code": "25SEUG202CPC5B",
+              "title": "Pedagogy of Teaching English"
+            }
+          ]
+        },
+        {
+          "code": "25SEUG202CDC3",
+          "title": "Equitable & Inclusive Education",
+          "category": "Cross Disability & Inclusion (CDC)",
+          "credits": 2,
+          "hours": 60,
+          "internalMarks": 10,
+          "externalMarks": 40,
+          "totalMarks": 50,
+          "examDuration": "1:30 Hours",
+          "description": "Creating barrier-free classroom environments, peer-mediated strategies, co-teaching models, and curriculum adaptation across grade levels."
+        },
+        {
+          "code": "25SEUG204DSSLDT5",
+          "title": "Supportive Skills for the Education of Children with Disabilities",
+          "category": "Disability Specialization (SLD)",
+          "credits": 2,
+          "hours": 60,
+          "internalMarks": 10,
+          "externalMarks": 40,
+          "totalMarks": 50,
+          "examDuration": "1:30 Hours",
+          "description": "Braille literacy, sign language basics, augmentative & alternative communication (AAC), sensory integration, and assistive orientation."
+        },
+        {
+          "code": "25SEUG202DSSLDT2",
+          "title": "Curriculum, Adaptation and Strategies for Teaching Expanded Curriculum",
+          "category": "Disability Specialization (SLD)",
+          "credits": 2,
+          "hours": 60,
+          "internalMarks": 10,
+          "externalMarks": 40,
+          "totalMarks": 50,
+          "examDuration": "1:30 Hours",
+          "description": "Principles of accommodation and modification, differentiating core content, tiered assignments, and compensatory learning strategies for SLD."
+        },
+        {
+          "code": "25SEUG204CDC5",
+          "title": "Psycho-Social and Family Issues",
+          "category": "Cross Disability & Inclusion (CDC)",
+          "credits": 2,
+          "hours": 60,
+          "internalMarks": 10,
+          "externalMarks": 40,
+          "totalMarks": 50,
+          "examDuration": "1:30 Hours",
+          "description": "Family-centered interventions, counseling parents, socio-emotional impact on siblings, community empowerment, and self-advocacy."
+        },
+        {
+          "code": "25SEUG202DSSLDP3",
+          "title": "Practical: Lesson Planning & Development of TLM (SLD)",
+          "category": "Practical Practicum",
+          "credits": 6,
+          "hours": 180,
+          "internalMarks": 0,
+          "externalMarks": 150,
+          "totalMarks": 150,
+          "examDuration": "3:00 Hours",
+          "isExternalExam": true,
+          "description": "Designing 30+ multisensory, low-cost/no-cost Teaching Learning Materials (TLMs), structured remedial lesson plans, and tactical worksheets for dyslexic learners."
+        }
+      ]
+    },
+    {
+      "semesterNumber": 3,
+      "semesterName": "Semester III",
+      "tagline": "Interventions, Assistive Tech & Intensive School Internship",
+      "credits": 20,
+      "totalMarks": 500,
+      "courses": [
+        {
+          "code": "26SEUG203DSSLDT3",
+          "title": "Intervention & Teaching Strategies (SLD)",
+          "category": "Disability Specialization (SLD)",
+          "credits": 2,
+          "hours": 60,
+          "internalMarks": 10,
+          "externalMarks": 40,
+          "totalMarks": 50,
+          "examDuration": "1:30 Hours",
+          "description": "Evidence-based cognitive-behavioral and meta-cognitive intervention strategies, Orton-Gillingham methods, reciprocal teaching, and remedial mathematics."
+        },
+        {
+          "code": "26SEUG203DSSLDT4",
+          "title": "ICT & Assistive Technology (SLD)",
+          "category": "Disability Specialization (SLD)",
+          "credits": 2,
+          "hours": 60,
+          "internalMarks": 10,
+          "externalMarks": 40,
+          "totalMarks": 50,
+          "examDuration": "1:30 Hours",
+          "description": "Digital reading pens, speech-to-text / text-to-speech software, mind-mapping apps, electronic graphic organizers, and smart classroom integrations."
+        },
+        {
+          "code": "26SEUG202DSSLDP4",
+          "title": "Practical: Execution of Lesson (Teaching Practice)",
+          "category": "Practical Teaching Practice",
+          "credits": 6,
+          "hours": 180,
+          "internalMarks": 0,
+          "externalMarks": 150,
+          "totalMarks": 150,
+          "examDuration": "3:00 Hours",
+          "isExternalExam": true,
+          "description": "Supervised practice teaching in schools, implementing remedial lesson plans, applying behavioral management, and student performance monitoring."
+        },
+        {
+          "code": "26SEUG203CDCPI1",
+          "title": "Internship at Inclusive School (Intensive 10-Week Attachment)",
+          "category": "Clinical / School Internship",
+          "credits": 10,
+          "hours": 300,
+          "internalMarks": 100,
+          "externalMarks": 150,
+          "totalMarks": 250,
+          "examDuration": "3:00 Hours",
+          "isExternalExam": true,
+          "description": "Immersion in regular mainstream inclusive schools: full-time teaching, co-teaching with regular teachers, parent-teacher conferences, and preparing case records for 5+ students with SLD."
+        }
+      ]
+    },
+    {
+      "semesterNumber": 4,
+      "semesterName": "Semester IV",
+      "tagline": "Life Skills, Professional Capacities, Dual Internship & Employability",
+      "credits": 20,
+      "totalMarks": 500,
+      "courses": [
+        {
+          "code": "26SEUG202CDC4",
+          "title": "Life Skills across Life Span",
+          "category": "Cross Disability (CDC)",
+          "credits": 2,
+          "hours": 60,
+          "internalMarks": 10,
+          "externalMarks": 40,
+          "totalMarks": 50,
+          "examDuration": "1:30 Hours",
+          "description": "WHO life skills, executive functioning, personal hygiene, emotional regulation, adolescent transition planning, and independent living skills."
+        },
+        {
+          "code": "26SEUG203EPC1",
+          "title": "Reading and Reflecting on Texts (EPC 1)",
+          "category": "Enhancing Professional Capacities (EPC)",
+          "credits": 2,
+          "hours": 60,
+          "internalMarks": 0,
+          "externalMarks": 50,
+          "totalMarks": 50,
+          "examDuration": "1:30 Hours",
+          "isExternalExam": true,
+          "description": "Critical analysis of empirical research, policy texts, autobiographies of individuals with LD, and reflective pedagogical journaling."
+        },
+        {
+          "code": "26SEUG203EPC2",
+          "title": "Drama and Art in Education (EPC 2)",
+          "category": "Enhancing Professional Capacities (EPC)",
+          "credits": 2,
+          "hours": 60,
+          "internalMarks": 0,
+          "externalMarks": 50,
+          "totalMarks": 50,
+          "examDuration": "1:30 Hours",
+          "isExternalExam": true,
+          "description": "Therapeutic drama, puppetry, expressive visual arts, creative movement, and storytelling techniques to engage neurodiverse learners."
+        },
+        {
+          "code": "26SEUG204EPC3",
+          "title": "Basic Research and Basic Statistics (EPC 3)",
+          "category": "Enhancing Professional Capacities (EPC)",
+          "credits": 2,
+          "hours": 60,
+          "internalMarks": 10,
+          "externalMarks": 40,
+          "totalMarks": 50,
+          "examDuration": "1:30 Hours",
+          "description": "Action research methodologies in special education classrooms, descriptive statistics, hypothesis testing, and single-subject design analysis."
+        },
+        {
+          "code": "26SEUG204CDC6 (A-F)",
+          "title": "Skill-Based Optional Course (Select any One from A to F)",
+          "category": "Skill Based Optional",
+          "credits": 2,
+          "hours": 60,
+          "internalMarks": 10,
+          "externalMarks": 40,
+          "totalMarks": 50,
+          "examDuration": "1:30 Hours",
+          "description": "Specialized advanced elective enabling focused capability development in school guidance, positive behavior management, or early childhood inclusion.",
+          "electives": [
+            {
+              "code": "26SEUG204CDC6A",
+              "title": "Guidance and Counseling"
+            },
+            {
+              "code": "26SEUG204CDC6B",
+              "title": "Positive Behaviour Supports"
+            },
+            {
+              "code": "26SEUG204CDC6C",
+              "title": "Early Childhood Care and Education"
+            },
+            {
+              "code": "26SEUG204CDC6D",
+              "title": "Community-Based Rehabilitation"
+            },
+            {
+              "code": "26SEUG204CDC6E",
+              "title": "Application of ICT in Education"
+            },
+            {
+              "code": "26SEUG204CDC6F",
+              "title": "Disability, SEDGs, and Gender"
+            }
+          ]
+        },
+        {
+          "code": "26SEUG204DSSLDPI2",
+          "title": "Internship at Inclusive School",
+          "category": "Inclusive School Internship",
+          "credits": 4,
+          "hours": 120,
+          "internalMarks": 0,
+          "externalMarks": 100,
+          "totalMarks": 100,
+          "examDuration": "3:00 Hours",
+          "isExternalExam": true,
+          "description": "Advanced inclusive school posting with direct responsibility for individualized lesson delivery, accommodations in term examinations, and school-wide awareness."
+        },
+        {
+          "code": "26SEUG204ODPSLD3",
+          "title": "Internship in Other Disability Special School",
+          "category": "Cross-Disability Special School Internship",
+          "credits": 4,
+          "hours": 120,
+          "internalMarks": 0,
+          "externalMarks": 100,
+          "totalMarks": 100,
+          "examDuration": "3:00 Hours",
+          "isExternalExam": true,
+          "description": "Practical cross-disability exposure in special schools catering to Hearing Impairment, Intellectual Disability, or Visual Impairment."
+        },
+        {
+          "code": "26SEUG204EPCP1",
+          "title": "Employability Skills for SLD",
+          "category": "Professional Skills Practicum",
+          "credits": 2,
+          "hours": 60,
+          "internalMarks": 0,
+          "externalMarks": 50,
+          "totalMarks": 50,
+          "examDuration": "1:30 Hours",
+          "isExternalExam": true,
+          "description": "Portfolio development, CV preparation, mock clinical interview drills, RCI central registration orientation, and career transition planning."
+        }
+      ]
+    }
+  ]
+}
